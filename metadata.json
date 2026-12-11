@@ -1,0 +1,6 @@
+{
+  "name": "WhatCanIDo",
+  "description": "Умная домашняя кладовая, контроль сроков годности и подбор рецептов из доступных продуктов.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
